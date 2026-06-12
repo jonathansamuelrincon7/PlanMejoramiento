@@ -1,0 +1,1364 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\datos\\conexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\datos\\conexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\instructor\\planesmejoramiento.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\instructor\\planesmejoramiento.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\instructor\\planesmejoramiento.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\instructor\\planesmejoramiento.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\instructor\\planescomite.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\instructor\\planescomite.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\instructor\\planescomite.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\instructor\\planescomite.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\instructor\\evaluacionplan.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\instructor\\evaluacionplan.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\instructor\\evaluacionplan.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\instructor\\evaluacionplan.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\instructor\\dashboardinstructor.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\instructor\\dashboardinstructor.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\instructor\\dashboardinstructor.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\instructor\\dashboardinstructor.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\aprendiz\\subirevidencia.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\aprendiz\\subirevidencia.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\aprendiz\\subirevidencia.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\aprendiz\\subirevidencia.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\aprendiz\\misplanes.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\aprendiz\\misplanes.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\aprendiz\\misplanes.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\aprendiz\\misplanes.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\aprendiz\\miperfil.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\aprendiz\\miperfil.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\aprendiz\\miperfil.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\aprendiz\\miperfil.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\aprendiz\\dashboardaprendiz.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\aprendiz\\dashboardaprendiz.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\aprendiz\\dashboardaprendiz.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\aprendiz\\dashboardaprendiz.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\administrador\\resultadosaprendizaje.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\administrador\\resultadosaprendizaje.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\administrador\\resultadosaprendizaje.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\administrador\\resultadosaprendizaje.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\administrador\\programas.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\administrador\\programas.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\administrador\\programas.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\administrador\\programas.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\administrador\\instructores.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\administrador\\instructores.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\administrador\\instructores.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\administrador\\instructores.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\administrador\\fichas.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\administrador\\fichas.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\administrador\\fichas.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\administrador\\fichas.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\administrador\\dashboardadmin.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\administrador\\dashboardadmin.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\administrador\\dashboardadmin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\administrador\\dashboardadmin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\administrador\\competencias.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\administrador\\competencias.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\administrador\\competencias.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\administrador\\competencias.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\administrador\\cargamasivaaprendices.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\administrador\\cargamasivaaprendices.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\administrador\\cargamasivaaprendices.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\administrador\\cargamasivaaprendices.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\administrador\\asignacioninstructorficha.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\administrador\\asignacioninstructorficha.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\administrador\\asignacioninstructorficha.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\administrador\\asignacioninstructorficha.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\administrador\\asignacionaprendizficha.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\administrador\\asignacionaprendizficha.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\administrador\\asignacionaprendizficha.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\administrador\\asignacionaprendizficha.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\administrador\\aprendices.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\administrador\\aprendices.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\administrador\\aprendices.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\administrador\\aprendices.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\sitemaster.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\sitemaster.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\vista\\sitemaster.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\vista\\sitemaster.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\modelo\\resultadoaprendizaje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\modelo\\resultadoaprendizaje.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\modelo\\actividadesplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\modelo\\actividadesplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\modelo\\aprendiz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\modelo\\aprendiz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\modelo\\evidencias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\modelo\\evidencias.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\modelo\\evaluaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\modelo\\evaluaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\modelo\\planesmejoramiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\modelo\\planesmejoramiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\modelo\\instructor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\modelo\\instructor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\modelo\\ficha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\modelo\\ficha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\modelo\\competencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\modelo\\competencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\modelo\\programa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\modelo\\programa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\modelo\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\modelo\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\logica\\usuariol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\logica\\usuariol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\datos\\usuariod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\datos\\usuariod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|c:\\users\\lenovo\\source\\repos\\planmejoramiento2\\planmejoramiento2\\logica\\loginl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\logica\\loginl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\logica\\aprendizl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\logica\\aprendizl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\datos\\instructord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\datos\\instructord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\datos\\rold.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\datos\\rold.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\logica\\fichal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\logica\\fichal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\logica\\centroformacionl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\logica\\centroformacionl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\datos\\centroformaciond.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\datos\\centroformaciond.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\datos\\fichad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\datos\\fichad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\logica\\roll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\logica\\roll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\datos\\logind.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\datos\\logind.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\logica\\planmejoramientol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\logica\\planmejoramientol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\datos\\planmejoramientod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\datos\\planmejoramientod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\datos\\aprendizd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\datos\\aprendizd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\logica\\instructorl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\logica\\instructorl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\logica\\programal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\logica\\programal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\datos\\programad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\datos\\programad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\modelo\\citacioncomite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\modelo\\citacioncomite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\modelo\\asignacioninstructorficha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\modelo\\asignacioninstructorficha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\modelo\\detalleplanresultado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\modelo\\detalleplanresultado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\modelo\\centroformacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\modelo\\centroformacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\modelo\\regional.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\modelo\\regional.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\modelo\\administradorcentro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\modelo\\administradorcentro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\planmejoramiento2\\modelo\\rol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030AA337-EC19-494F-A0FF-F01739334C05}|PlanMejoramiento2\\PlanMejoramiento2.csproj|solutionrelative:planmejoramiento2\\modelo\\rol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 243,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6d4078d1-5951-4ed1-ac0e-0a8099c1cce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DashboardInstructor.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Instructor\\DashboardInstructor.aspx.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Instructor\\DashboardInstructor.aspx.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Instructor\\DashboardInstructor.aspx.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Instructor\\DashboardInstructor.aspx.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAIwEkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T16:06:21.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Login.aspx",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Login.aspx",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Login.aspx",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-12T13:40:33.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PlanesMejoramiento.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Instructor\\PlanesMejoramiento.aspx.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Instructor\\PlanesMejoramiento.aspx.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Instructor\\PlanesMejoramiento.aspx.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Instructor\\PlanesMejoramiento.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T16:09:08.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SubirEvidencia.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Aprendiz\\SubirEvidencia.aspx.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Aprendiz\\SubirEvidencia.aspx.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Aprendiz\\SubirEvidencia.aspx.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Aprendiz\\SubirEvidencia.aspx.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAIwJYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T16:05:48.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Login.aspx.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Login.aspx.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Login.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswAkAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T13:40:53.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ConexionDB.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Datos\\ConexionDB.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Datos\\ConexionDB.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Datos\\ConexionDB.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Datos\\ConexionDB.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAwwBgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T20:56:04.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EvaluacionPlan.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Instructor\\EvaluacionPlan.aspx.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Instructor\\EvaluacionPlan.aspx.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Instructor\\EvaluacionPlan.aspx.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Instructor\\EvaluacionPlan.aspx.cs",
+              "ViewState": "AgIAACwBAAAAAAAAAADwv24BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T16:07:08.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PlanesComite.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Instructor\\PlanesComite.aspx.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Instructor\\PlanesComite.aspx.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Instructor\\PlanesComite.aspx.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Instructor\\PlanesComite.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T16:08:12.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MisPlanes.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Aprendiz\\MisPlanes.aspx.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Aprendiz\\MisPlanes.aspx.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Aprendiz\\MisPlanes.aspx.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Aprendiz\\MisPlanes.aspx.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAIwEMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T16:05:18.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PlanesMejoramiento.aspx",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Instructor\\PlanesMejoramiento.aspx",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Instructor\\PlanesMejoramiento.aspx",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Instructor\\PlanesMejoramiento.aspx",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Instructor\\PlanesMejoramiento.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-12T14:45:42.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MiPerfil.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Aprendiz\\MiPerfil.aspx.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Aprendiz\\MiPerfil.aspx.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Aprendiz\\MiPerfil.aspx.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Aprendiz\\MiPerfil.aspx.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T15:44:47.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PlanesComite.aspx",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Instructor\\PlanesComite.aspx",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Instructor\\PlanesComite.aspx",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Instructor\\PlanesComite.aspx",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Instructor\\PlanesComite.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-12T14:46:15.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MiPerfil.aspx",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Aprendiz\\MiPerfil.aspx",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Aprendiz\\MiPerfil.aspx",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Aprendiz\\MiPerfil.aspx",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Aprendiz\\MiPerfil.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-12T14:55:32.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EvaluacionPlan.aspx",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Instructor\\EvaluacionPlan.aspx",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Instructor\\EvaluacionPlan.aspx",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Instructor\\EvaluacionPlan.aspx",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Instructor\\EvaluacionPlan.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-12T14:46:02.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DashboardAprendiz.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Aprendiz\\DashboardAprendiz.aspx.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Aprendiz\\DashboardAprendiz.aspx.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Aprendiz\\DashboardAprendiz.aspx.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Aprendiz\\DashboardAprendiz.aspx.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAIwFwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T16:04:27.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DashboardInstructor.aspx",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Instructor\\DashboardInstructor.aspx",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Instructor\\DashboardInstructor.aspx",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Instructor\\DashboardInstructor.aspx",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Instructor\\DashboardInstructor.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-12T14:45:23.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ResultadosAprendizaje.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\ResultadosAprendizaje.aspx.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Administrador\\ResultadosAprendizaje.aspx.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\ResultadosAprendizaje.aspx.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Administrador\\ResultadosAprendizaje.aspx.cs",
+              "ViewState": "AgIAAMsAAAAAAAAAAAAIwOcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T16:03:23.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SubirEvidencia.aspx",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Aprendiz\\SubirEvidencia.aspx",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Aprendiz\\SubirEvidencia.aspx",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Aprendiz\\SubirEvidencia.aspx",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Aprendiz\\SubirEvidencia.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-12T14:55:14.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ResultadosAprendizaje.aspx",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\ResultadosAprendizaje.aspx",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Administrador\\ResultadosAprendizaje.aspx",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\ResultadosAprendizaje.aspx",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Administrador\\ResultadosAprendizaje.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-12T13:48:42.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MisPlanes.aspx",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Aprendiz\\MisPlanes.aspx",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Aprendiz\\MisPlanes.aspx",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Aprendiz\\MisPlanes.aspx",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Aprendiz\\MisPlanes.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-12T14:54:58.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Programas.aspx",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\Programas.aspx",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Administrador\\Programas.aspx",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\Programas.aspx",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Administrador\\Programas.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-12T13:48:11.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Instructores.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\Instructores.aspx.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Administrador\\Instructores.aspx.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\Instructores.aspx.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Administrador\\Instructores.aspx.cs",
+              "ViewState": "AgIAAAYBAAAAAAAAAAAIwCIBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T16:03:06.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Fichas.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\Fichas.aspx.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Administrador\\Fichas.aspx.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\Fichas.aspx.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Administrador\\Fichas.aspx.cs",
+              "ViewState": "AgIAAP8AAAAAAAAAAAAIwBsBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T16:01:56.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DashboardAprendiz.aspx",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Aprendiz\\DashboardAprendiz.aspx",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Aprendiz\\DashboardAprendiz.aspx",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Aprendiz\\DashboardAprendiz.aspx",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Aprendiz\\DashboardAprendiz.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-12T14:54:41.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Fichas.aspx",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\Fichas.aspx",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Administrador\\Fichas.aspx",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\Fichas.aspx",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Administrador\\Fichas.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-12T13:48:54.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Programas.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\Programas.aspx.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Administrador\\Programas.aspx.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\Programas.aspx.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Administrador\\Programas.aspx.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAowAMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T14:36:39.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DashboardAdmin.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\DashboardAdmin.aspx.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Administrador\\DashboardAdmin.aspx.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\DashboardAdmin.aspx.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Administrador\\DashboardAdmin.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T15:48:18.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DashboardAdmin.aspx",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\DashboardAdmin.aspx",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Administrador\\DashboardAdmin.aspx",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\DashboardAdmin.aspx",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Administrador\\DashboardAdmin.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-12T13:47:57.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Competencias.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\Competencias.aspx.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Administrador\\Competencias.aspx.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\Competencias.aspx.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Administrador\\Competencias.aspx.cs",
+              "ViewState": "AgIAAMgAAAAAAAAAAAAIwOQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T16:01:42.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Instructores.aspx",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\Instructores.aspx",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Administrador\\Instructores.aspx",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\Instructores.aspx",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Administrador\\Instructores.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-12T13:49:09.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CargaMasivaAprendices.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\CargaMasivaAprendices.aspx.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Administrador\\CargaMasivaAprendices.aspx.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\CargaMasivaAprendices.aspx.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Administrador\\CargaMasivaAprendices.aspx.cs",
+              "ViewState": "AgIAAL0AAAAAAAAAAAAIwNkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T14:44:16.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CargaMasivaAprendices.aspx",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\CargaMasivaAprendices.aspx",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Administrador\\CargaMasivaAprendices.aspx",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\CargaMasivaAprendices.aspx",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Administrador\\CargaMasivaAprendices.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-12T13:50:29.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AsignacionInstructorFicha.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\AsignacionInstructorFicha.aspx.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Administrador\\AsignacionInstructorFicha.aspx.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\AsignacionInstructorFicha.aspx.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Administrador\\AsignacionInstructorFicha.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T15:59:01.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AsignacionAprendizFicha.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\AsignacionAprendizFicha.aspx.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Administrador\\AsignacionAprendizFicha.aspx.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\AsignacionAprendizFicha.aspx.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Administrador\\AsignacionAprendizFicha.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T15:57:31.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Competencias.aspx",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\Competencias.aspx",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Administrador\\Competencias.aspx",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\Competencias.aspx",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Administrador\\Competencias.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-12T13:48:24.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Aprendices.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\Aprendices.aspx.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Administrador\\Aprendices.aspx.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\Aprendices.aspx.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Administrador\\Aprendices.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T15:55:13.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AsignacionInstructorFicha.aspx",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\AsignacionInstructorFicha.aspx",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Administrador\\AsignacionInstructorFicha.aspx",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\AsignacionInstructorFicha.aspx",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Administrador\\AsignacionInstructorFicha.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-12T13:49:48.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AsignacionAprendizFicha.aspx",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\AsignacionAprendizFicha.aspx",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Administrador\\AsignacionAprendizFicha.aspx",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\AsignacionAprendizFicha.aspx",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Administrador\\AsignacionAprendizFicha.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-12T13:50:09.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Aprendices.aspx",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\Aprendices.aspx",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\Administrador\\Aprendices.aspx",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\Administrador\\Aprendices.aspx",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\Administrador\\Aprendices.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-12T13:49:24.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "SiteMaster.Master",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\SiteMaster.Master",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\SiteMaster.Master",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\SiteMaster.Master",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\SiteMaster.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-06-12T13:53:11.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "SiteMaster.Master.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\SiteMaster.Master.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Vista\\SiteMaster.Master.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Vista\\SiteMaster.Master.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Vista\\SiteMaster.Master.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAgwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T13:53:35.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ResultadoAprendizaje.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\ResultadoAprendizaje.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Modelo\\ResultadoAprendizaje.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\ResultadoAprendizaje.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Modelo\\ResultadoAprendizaje.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T21:43:13.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ActividadesPlan.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\ActividadesPlan.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Modelo\\ActividadesPlan.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\ActividadesPlan.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Modelo\\ActividadesPlan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T21:47:38.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Aprendiz.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\Aprendiz.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Modelo\\Aprendiz.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\Aprendiz.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Modelo\\Aprendiz.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T21:04:58.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Evidencias.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\Evidencias.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Modelo\\Evidencias.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\Evidencias.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Modelo\\Evidencias.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T21:48:12.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Evaluaciones.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\Evaluaciones.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Modelo\\Evaluaciones.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\Evaluaciones.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Modelo\\Evaluaciones.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T21:48:42.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "PlanesMejoramiento.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\PlanesMejoramiento.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Modelo\\PlanesMejoramiento.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\PlanesMejoramiento.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Modelo\\PlanesMejoramiento.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T21:44:14.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Instructor.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\Instructor.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Modelo\\Instructor.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\Instructor.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Modelo\\Instructor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T21:03:49.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Ficha.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\Ficha.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Modelo\\Ficha.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\Ficha.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Modelo\\Ficha.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T21:43:42.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Competencia.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\Competencia.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Modelo\\Competencia.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\Competencia.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Modelo\\Competencia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T21:42:41.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Programa.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\Programa.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Modelo\\Programa.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\Programa.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Modelo\\Programa.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAQwBEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T21:42:12.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "UsuarioL.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Logica\\UsuarioL.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Logica\\UsuarioL.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Logica\\UsuarioL.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Logica\\UsuarioL.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T21:51:05.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "UsuarioD.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Datos\\UsuarioD.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Datos\\UsuarioD.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Datos\\UsuarioD.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Datos\\UsuarioD.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAIwHIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T21:04:51.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\Usuario.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Modelo\\Usuario.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\Usuario.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Modelo\\Usuario.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAzwBMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T21:01:38.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Web.config",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Web.config",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Web.config",
+              "RelativeToolTip": "PlanMejoramiento2\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-06-05T19:19:47.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "RolL.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Logica\\RolL.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Logica\\RolL.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Logica\\RolL.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Logica\\RolL.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T19:22:33.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "CentroFormacionD.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Datos\\CentroFormacionD.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Datos\\CentroFormacionD.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Datos\\CentroFormacionD.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Datos\\CentroFormacionD.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAQwCEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T20:17:06.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "RolD.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Datos\\RolD.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Datos\\RolD.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Datos\\RolD.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Datos\\RolD.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T19:13:12.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "FichaL.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Logica\\FichaL.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Logica\\FichaL.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Logica\\FichaL.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Logica\\FichaL.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCkAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T22:33:26.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "InstructorD.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Datos\\InstructorD.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Datos\\InstructorD.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Datos\\InstructorD.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Datos\\InstructorD.cs",
+              "ViewState": "AgIAAKsAAAAAAAAAAAAowKUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T21:48:30.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "AprendizL.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Logica\\AprendizL.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Logica\\AprendizL.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Logica\\AprendizL.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Logica\\AprendizL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T22:16:57.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "LoginL.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Logica\\LoginL.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Logica\\LoginL.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Logica\\LoginL.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Logica\\LoginL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T21:01:04.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "CentroFormacionL.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Logica\\CentroFormacionL.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Logica\\CentroFormacionL.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Logica\\CentroFormacionL.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Logica\\CentroFormacionL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T22:03:08.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "FichaD.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Datos\\FichaD.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Datos\\FichaD.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Datos\\FichaD.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Datos\\FichaD.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAQwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T22:21:32.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "LoginD.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Datos\\LoginD.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Datos\\LoginD.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Datos\\LoginD.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Datos\\LoginD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T21:00:22.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "PlanMejoramientoL.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Logica\\PlanMejoramientoL.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Logica\\PlanMejoramientoL.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Logica\\PlanMejoramientoL.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Logica\\PlanMejoramientoL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T20:00:25.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "PlanMejoramientoD.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Datos\\PlanMejoramientoD.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Datos\\PlanMejoramientoD.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Datos\\PlanMejoramientoD.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Datos\\PlanMejoramientoD.cs",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAowDMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T22:25:53.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "InstructorL.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Logica\\InstructorL.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Logica\\InstructorL.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Logica\\InstructorL.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Logica\\InstructorL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T21:50:58.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "AprendizD.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Datos\\AprendizD.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Datos\\AprendizD.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Datos\\AprendizD.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Datos\\AprendizD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T22:12:00.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "ProgramaL.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Logica\\ProgramaL.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Logica\\ProgramaL.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Logica\\ProgramaL.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Logica\\ProgramaL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T22:10:50.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "ProgramaD.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Datos\\ProgramaD.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Datos\\ProgramaD.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Datos\\ProgramaD.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Datos\\ProgramaD.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAkwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T21:54:43.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "CitacionComite.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\CitacionComite.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Modelo\\CitacionComite.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\CitacionComite.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Modelo\\CitacionComite.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T21:50:20.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "AsignacionInstructorFicha.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\AsignacionInstructorFicha.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Modelo\\AsignacionInstructorFicha.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\AsignacionInstructorFicha.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Modelo\\AsignacionInstructorFicha.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T21:49:39.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "DetallePlanResultado.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\DetallePlanResultado.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Modelo\\DetallePlanResultado.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\DetallePlanResultado.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Modelo\\DetallePlanResultado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T21:44:57.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "CentroFormacion.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\CentroFormacion.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Modelo\\CentroFormacion.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\CentroFormacion.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Modelo\\CentroFormacion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T21:41:42.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "Regional.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\Regional.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Modelo\\Regional.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\Regional.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Modelo\\Regional.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T21:40:39.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "AdministradorCentro.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\AdministradorCentro.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Modelo\\AdministradorCentro.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\AdministradorCentro.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Modelo\\AdministradorCentro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T21:02:36.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "Rol.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\Rol.cs",
+              "RelativeDocumentMoniker": "PlanMejoramiento2\\Modelo\\Rol.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\PlanMejoramiento2\\PlanMejoramiento2\\Modelo\\Rol.cs",
+              "RelativeToolTip": "PlanMejoramiento2\\Modelo\\Rol.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T21:00:26.997Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 975,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

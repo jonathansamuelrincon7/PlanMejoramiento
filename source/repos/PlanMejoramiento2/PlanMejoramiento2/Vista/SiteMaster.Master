@@ -1,0 +1,110 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="SiteMaster.Master.cs" Inherits="PlanMejoramiento2.Vista.SiteAdmin" %>
+
+<!DOCTYPE html>
+<html lang="es">
+<head runat="server">
+    <meta charset="utf-8" />
+    <title>Sistema de Planes de Mejoramiento</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <style>
+        body {
+            overflow-x: hidden;
+            background-color: #f5f7fa;
+        }
+        .sidebar {
+            min-height: 100vh;
+            background: #00324D;
+        }
+        .sidebar .nav-link {
+            color: white;
+            padding: 12px;
+            border-radius: 5px;
+            margin-bottom: 5px;
+        }
+        .sidebar .nav-link:hover {
+            background: #004d73;
+        }
+        .navbar-sena {
+            background: #39A900;
+        }
+        .content {
+            padding: 20px;
+        }
+        .footer {
+            background: #f1f1f1;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+    <asp:ContentPlaceHolder ID="head" runat="server"></asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-sena">
+        <div class="container-fluid">
+            <span class="navbar-brand fw-bold">SENA - Planes de Mejoramiento</span>
+            <div class="d-flex align-items-center">
+                <asp:Label ID="lblUsuario" runat="server" CssClass="text-white me-3 fw-semibold"></asp:Label>
+                <asp:Button ID="btnCerrarSesion" runat="server" Text="Cerrar Sesión" CssClass="btn btn-light btn-sm" OnClick="btnCerrarSesion_Click" />
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid">
+        <div class="row">
+            
+            <div class="col-md-2 sidebar p-3">
+                <h5 class="text-white mb-4">
+                    <asp:Label ID="lblNombreRol" runat="server" Text="Menú Nav"></asp:Label>
+                </h5>
+
+                <ul class="nav flex-column">
+                    
+                    <asp:Panel ID="pnlMenuAdmin" runat="server" Visible="false">
+                        <li class="nav-item"><a class="nav-link" href="/Vista/Administrador/DashboardAdmin.aspx">Dashboard</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/Vista/Administrador/Programas.aspx">Programas</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/Vista/Administrador/Competencias.aspx">Competencias</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/Vista/Administrador/ResultadosAprendizaje.aspx">Resultados</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/Vista/Administrador/Fichas.aspx">Fichas</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/Vista/Administrador/Instructores.aspx">Instructores</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/Vista/Administrador/Aprendices.aspx">Aprendices</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/Vista/Administrador/AsignacionInstructorFicha.aspx">Instructor - Ficha</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/Vista/Administrador/AsignacionAprendizFicha.aspx">Aprendiz - Ficha</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/Vista/Administrador/CargaMasivaAprendices.aspx">Carga Excel</a></li>
+                    </asp:Panel>
+
+                    <asp:Panel ID="pnlMenuInstructor" runat="server" Visible="false">
+                        <li class="nav-item"><a class="nav-link" href="/Vista/Instructor/DashboardInstructor.aspx">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/Vista/Instructor/PlanesMejoramiento.aspx">Planes de Mejoramiento</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/Vista/Instructor/EvaluacionPlan.aspx">Evaluar Evidencias</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/Vista/Instructor/PlanesComite.aspx">Planes Comité</a></li>
+                    </asp:Panel>
+
+                    <asp:Panel ID="pnlMenuAprendiz" runat="server" Visible="false">
+                        <li class="nav-item"><a class="nav-link" href="/Vista/Aprendiz/DashboardAprendiz.aspx">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/Vista/Aprendiz/MisPlanes.aspx">Mis Planes</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/Vista/Aprendiz/SubirEvidencia.aspx">Subir Evidencia</a></li>
+                        <li class="nav-item"><a class="nav-link" href="/Vista/Aprendiz/MiPerfil.aspx">Mi Perfil</a></li>
+                    </asp:Panel>
+
+                </ul>
+            </div>
+
+            <div class="col-md-10 content">
+                <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server"></asp:ContentPlaceHolder>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="footer">
+        ADSO - Sistema de Gestión de Planes de Mejoramiento © 2026
+    </div>
+    </form>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
